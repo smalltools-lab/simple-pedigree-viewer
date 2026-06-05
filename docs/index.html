@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>簡易血統ビューア</title>
+  <meta name="description" content="JRA-VAN Data Lab. のレース出走馬から、3代血統を手早く確認できるWindows向けビューアです。">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main>
+    <section class="hero" aria-labelledby="title">
+      <div class="hero-copy">
+        <p class="eyebrow">Windows向け 血統確認ツール</p>
+        <h1 id="title">簡易血統ビューア</h1>
+        <p class="lead">JRA-VAN Data Lab. のレース出走馬から、3代血統を手早く確認できるシンプルなビューアです。</p>
+      </div>
+      <div class="hero-visual" aria-label="簡易血統ビューアのアイコンと画面イメージ">
+        <img class="app-icon" src="assets/app-icon.png" alt="">
+        <div class="window-preview" aria-hidden="true">
+          <div class="window-bar"></div>
+          <div class="window-body">
+            <div class="side-panel">
+              <div class="calendar-grid">
+                <span></span><span></span><span></span><span></span><span></span><span></span>
+                <span></span><span></span><span class="active"></span><span></span><span></span><span></span>
+              </div>
+              <div class="race-row"></div>
+              <div class="race-row short"></div>
+              <div class="horse-table">
+                <span></span><span></span><span></span><span></span>
+              </div>
+            </div>
+            <div class="pedigree-panel">
+              <div class="horse-name"></div>
+              <div class="pedigree-grid">
+                <span class="father"></span><span class="father"></span><span class="father small"></span>
+                <span class="mother"></span><span class="mother"></span><span class="mother small"></span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+</body>
+</html>
